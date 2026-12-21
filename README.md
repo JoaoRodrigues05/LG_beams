@@ -24,13 +24,13 @@ Each stage writes its figures and a `stageN_results.txt` file to `results/stageN
 | `physics.py` | LG beam formula, measurements on a sampled beam, FFT propagation, polarizability and optical forces |
 | `dynamics.py` | radial force table, trap finding, Brownian (Euler-Maruyama) simulation, exact mean first-passage time |
 | `tools.py` | output folder, saving figures and the results file |
-| `stages/stage1_beams.py` | mode checks, FFT propagation, Gouy phase, paraxial error (~1 min) |
-| `stages/stage2_forces.py` | trap depth, stiffness, OAM torque for several materials and modes, axial balance (~5 s) |
-| `stages/stage3_trapping.py` | equipartition, power spectrum, Boltzmann check, escape times and trap stability (~3 min) |
-| `stages/stage4_orbits.py` | orbital motion vs l, fixed waist vs fixed ring, Peclet number, gold, spin estimate (~4 min) |
-| `stages/stage5_parameters.py` | regime map (radius x power), scaling laws, effect of index and waist (~2 s) |
+| `stages/stage1_beams.py` | mode checks, FFT propagation, Gouy phase, paraxial error |
+| `stages/stage2_forces.py` | trap depth, stiffness, OAM torque for several materials and modes, axial balance |
+| `stages/stage3_trapping.py` | equipartition, power spectrum, Boltzmann check, escape times and trap stability |
+| `stages/stage4_orbits.py` | orbital motion vs l, fixed waist vs fixed ring, Peclet number, gold, spin estimate |
+| `stages/stage5_parameters.py` | regime map (radius x power), scaling laws, effect of index and waist |
 
-## Figures (10 in total, sized for a short report)
+## Figures (10 in total)
 
 | Figure | Shows |
 | --- | --- |
@@ -47,6 +47,3 @@ Each stage writes its figures and a `stageN_results.txt` file to `results/stageN
 
 Everything else (checks, tables, sweeps) is printed in each `stageN_results.txt`.
 
-`old_version/` holds the previous code (one script per stage) and its outputs, for comparison.
-
-Theory, modelling choices and all results are written up in the project summary (`summary/`).
