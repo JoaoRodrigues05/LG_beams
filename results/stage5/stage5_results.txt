@@ -1,0 +1,32 @@
+Stage 5: parameter study (static trap properties, z = 0)
+
+1. Regime map, polystyrene in LG_0^1, w0 = 1 um
+   a =  19.9 nm: P for 10 kBT =   6318.7 mW, P for Pe = 1 =   990.70 W
+   a =  49.9 nm: P for 10 kBT =    402.4 mW, P for Pe = 1 =     4.02 W
+   a =  62.7 nm: P for 10 kBT =    202.1 mW, P for Pe = 1 =     1.01 W
+   a =  99.2 nm: P for 10 kBT =     51.1 mW, P for Pe = 1 =     0.06 W
+   dipole validity ka = 0.5 -> a = 64 nm. Inside the valid region, orbiting with Pe >= 1 needs P >= 0.92 W
+
+2. Scaling laws: d ln Q / d ln X measured numerically (factor 1.1 around the default) vs analytic
+   U0 vs a (PS)                     measured  +3.00   analytic 3
+   U0 vs P (PS)                     measured  +1.00   analytic 1
+   U0 vs w0 (PS)                    measured  -2.00   analytic -2
+   U0 vs lambda (PS, fixed n)       measured  +0.00   analytic 0 (+ tiny radiative part)
+   tau vs a (PS)                    measured  +6.00   analytic 6 (scattering)
+   tau vs a (gold)                  measured  +3.77   analytic 3 + 3 f_sca = 3.77  (f_sca = 0.26)
+   tau vs lambda (PS)               measured  -3.00   analytic -3
+   tau vs lambda (gold, fixed eps)  measured  -0.77   analytic -3 f_sca = -0.77
+   tau vs w0 (PS)                   measured  -2.00   analytic -2
+   Omega vs w0 (PS)                 measured  -4.00   analytic -4
+   Omega vs a (PS)                  measured  +5.00   analytic 5 (= 6 - 1 from drag)
+
+3. Particle index at 1 W, a = 50 nm, LG_0^1:
+   n_p = 1.00: U0 = 33.9 kBT on the dark axis, Pe = 0.0e+00
+   n_p = n_m = 1.33: U0 = 0.0 kBT (no trap)
+   n_p = 1.60: U0 = 26.0 kBT on the ring, Pe = 0.27
+   n_p = 2.00: U0 = 59.3 kBT on the ring, Pe = 1.42
+
+4. Beam waist, polystyrene 50 nm, P = 1 W
+   l = 1: w0 = 1 um -> U0 = 25.1 kBT, Omega = 2.31 rad/s;  w0 = 3 um -> U0 = 2.8 kBT, Omega = 0.028 rad/s
+   l = 3: w0 = 1 um -> U0 = 15.3 kBT, Omega = 1.41 rad/s;  w0 = 3 um -> U0 = 1.7 kBT, Omega = 0.017 rad/s
+

@@ -1,0 +1,35 @@
+Stage 4: OAM transfer and orbital motion (2D, z = 0), P = 1 W, w0 = 1 um, 50 nm polystyrene
+
+A. Fixed waist w0 = 1 um. Omega in rad/s; t* = time for one particle's drift to beat diffusion
+    l  r0 um  U0/kT     Pe        Omega sim Omega pred  (point)  D_th sim D_th pred   t* (s)  escaped
+   -2  1.000   18.4 -0.373  -1.6522 ± 0.0629    -1.6479  -1.6954     3.957     4.549      3.4    0/100
+   -1  0.707   25.1 -0.253  -2.3250 ± 0.0953    -2.2577  -2.3046     9.087     9.098      3.6    0/100
+    0  0.000   68.2  0.000                 -     0.0000   0.0000         -       nan        -    0/100
+    1  0.707   25.1  0.253   2.2360 ± 0.1012     2.2577   2.3046    10.235     9.098      3.6    0/100
+    2  1.000   18.4  0.373   1.6339 ± 0.0688     1.6479   1.6954     4.727     4.549      3.4    0/100
+    3  1.225   15.3  0.463   1.2527 ± 0.0529     1.3552   1.4044     2.795     3.033      3.3    0/100
+    4  1.414   13.3  0.538   1.1549 ± 0.0423     1.1750   1.2246     1.773     2.275      3.3    1/100
+    5  1.581   12.0  0.604   0.9682 ± 0.0453     1.0498   1.0993     2.055     1.820      3.3    0/100
+
+B. Fixed ring radius 1.225 um (w0 = r_ring sqrt(2/l)), P = 1 W
+  l = 1: w0 = 1.732 um, U0 =   8.4 kBT, Pe = 0.084, Omega sim = 0.2248 ± 0.0522, pred = 0.2381 rad/s, t* = 107.3 s, escaped 11/100
+  l = 2: w0 = 1.225 um, U0 =  12.3 kBT, Pe = 0.249, Omega sim = 0.6417 ± 0.0624, pred = 0.7206 rad/s, t* = 11.7 s, escaped 1/100
+  l = 3: w0 = 1.000 um, U0 =  15.3 kBT, Pe = 0.463, Omega sim = 1.4022 ± 0.0511, pred = 1.3552 rad/s, t* = 3.3 s, escaped 0/100
+  l = 4: w0 = 0.866 um, U0 =  17.8 kBT, Pe = 0.718, Omega sim = 2.1238 ± 0.0539, pred = 2.1122 rad/s, t* = 1.4 s, escaped 0/100
+
+C. Single-particle traces, LG_0^1, as power (and Pe) grows -- powers above 1 W are illustrative only
+  P =    1 W: Pe = 0.25, Omega sim = 3.24 ± 1.00, pred = 2.26 rad/s, U0 = 25 kBT
+  P =    5 W: Pe = 1.27, Omega sim = 12.09 ± 0.66, pred = 11.48 rad/s, U0 = 125 kBT
+  P =   20 W: Pe = 5.07, Omega sim = 44.19 ± 0.64, pred = 46.06 rad/s, U0 = 502 kBT
+
+D. Absorbing particle: gold a = 20 nm, LG_0^1, P = 1 W
+  gold: U0 = 14.3 kBT, Pe = 0.324, Omega sim = 6.862 ± 0.150, pred = 7.081 rad/s, t* = 0.9 s  (polystyrene 50 nm: Omega = 2.236, t* = 3.6 s)
+  SPIN (circular polarization, sigma = +1) of the same gold sphere sitting on the ring:
+    sigma_abs = 7.41e-18 m^2, I_ring = 2.34e+11 W/m^2, tau_spin = sigma P_abs/omega = 9.81e-22 N m
+    rotational drag 8 pi eta a^3 = 1.91e-25 N m s -> spin rate = 5134 rad/s = 817 Hz; spin Peclet tau/kBT = 0.241
+    (orbital torque on the same particle: 1.32e-21 N m; orbit speed 6.86 rad/s)
+    rotational diffusion D_r = 2.13e+04 rad^2/s -> spin beats rotational noise after t* = 2 D_r/Om^2 = 1.62 ms  (tau/kBT alone understates this: the drag is tiny)
+    heating: absorbed power 1.74 uW -> surface temperature rise ~ 12 K (not in the model)
+    a sphere looks the same at every rotation angle, so this spin is not visible in images;
+    experiments use birefringent or non-spherical particles to see it.
+    polystyrene: no absorption in this model -> no spin torque from SAM, whatever sigma is.

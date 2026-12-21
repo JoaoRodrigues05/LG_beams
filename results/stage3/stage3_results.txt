@@ -1,0 +1,40 @@
+Stage 3: Brownian dynamics, 50 nm polystyrene in water, w0 = 1 um, lambda0 = 1064 nm
+gamma = 8.954e-10 kg/s, D = 4.549 um^2/s
+
+A. Gaussian trap, P = 1 W
+  U0 = 68.2 kBT, kappa = 4U0/w0^2 = 1.1105 pN/um, f_c(theory) = 197.4 Hz
+  <x^2> simulated = 3797.3 nm^2,  kBT/kappa = 3667.7 nm^2 (ratio 1.035),  exact Boltzmann (anharmonic) = 3781.3 nm^2 (ratio 1.004)
+  PSD fit: f_c = 194.9 Hz (theory 197.4, rel. diff -0.013); D = 4.604 um^2/s (theory 4.549, rel. diff +0.012)
+
+B. Ring traps at P = 1 W: simulated radial distribution vs Boltzmann r exp(-U/kBT)
+  LG_0^1: <r> sim = 0.7178 um vs Boltzmann 0.7183 um; std sim = 72.8 nm vs 72.8 nm; ring at 0.707 um
+  LG_0^3: <r> sim = 1.2356 um vs Boltzmann 1.2360 um; std sim = 95.8 nm vs 95.8 nm; ring at 1.225 um
+  LG_1^1: <r> sim = 0.4737 um vs Boltzmann 0.4734 um; std sim = 46.5 nm vs 45.9 nm; ring at 0.468 um
+
+C. Trapping stability: N = 200 particles started at the minimum, followed for 4 s
+   escape = crossing the radius where U has recovered to 2 % of its minimum
+  LG_0^0: U0 = 1.5 kBT (P =   22.0 mW): trapped after 1 s =   0.0 %, mean escape time sim =   153.6 ms, exact MFPT =   166.0 ms
+  LG_0^0: U0 = 2.0 kBT (P =   29.3 mW): trapped after 1 s =   0.0 %, mean escape time sim =   202.6 ms, exact MFPT =   198.2 ms
+  LG_0^0: U0 = 3.0 kBT (P =   44.0 mW): trapped after 1 s =   4.0 %, mean escape time sim =   314.6 ms, exact MFPT =   298.7 ms
+  LG_0^0: U0 = 4.0 kBT (P =   58.7 mW): trapped after 1 s =  10.0 %, mean escape time sim =   464.5 ms, exact MFPT =   486.0 ms
+  LG_0^0: U0 = 5.0 kBT (P =   73.4 mW): trapped after 1 s =  27.5 %, mean escape time sim =   838.1 ms, exact MFPT =   851.2 ms
+  LG_0^0: U0 = 6.0 kBT (P =   88.0 mW): trapped after 1 s =  55.0 %, mean escape time sim =     n/a   , exact MFPT =  1592.3 ms
+  LG_0^0: U0 = 7.0 kBT (P =  102.7 mW): trapped after 1 s =  70.5 %, mean escape time sim =     n/a   , exact MFPT =  3146.1 ms
+  LG_0^0: Arrhenius slope d ln(MFPT)/d(U0/kBT) from the exact formula, 8-12 kBT: 0.79 (Kramers limit: 1); 10 kBT -> MFPT = 30.4 s
+  LG_0^1: U0 = 1.5 kBT (P =   59.8 mW): trapped after 1 s =   1.5 %, mean escape time sim =   290.4 ms, exact MFPT =   279.2 ms
+  LG_0^1: U0 = 2.0 kBT (P =   79.8 mW): trapped after 1 s =   5.0 %, mean escape time sim =   354.8 ms, exact MFPT =   354.9 ms
+  LG_0^1: U0 = 3.0 kBT (P =  119.6 mW): trapped after 1 s =  21.0 %, mean escape time sim =   656.1 ms, exact MFPT =   617.3 ms
+  LG_0^1: U0 = 4.0 kBT (P =  159.5 mW): trapped after 1 s =  42.5 %, mean escape time sim =     n/a   , exact MFPT =  1168.7 ms
+  LG_0^1: U0 = 5.0 kBT (P =  199.4 mW): trapped after 1 s =  71.5 %, mean escape time sim =     n/a   , exact MFPT =  2365.1 ms
+  LG_0^1: U0 = 6.0 kBT (P =  239.3 mW): trapped after 1 s =  82.5 %, mean escape time sim =     n/a   , exact MFPT =  5033.1 ms
+  LG_0^1: U0 = 7.0 kBT (P =  279.2 mW): trapped after 1 s =  88.5 %, mean escape time sim =     n/a   , exact MFPT = 11114.4 ms
+  LG_0^1: Arrhenius slope d ln(MFPT)/d(U0/kBT) from the exact formula, 8-12 kBT: 0.86 (Kramers limit: 1); 10 kBT -> MFPT = 137.5 s
+  LG_0^3: U0 = 1.5 kBT (P =   98.2 mW): trapped after 1 s =   7.5 %, mean escape time sim =   405.9 ms, exact MFPT =   342.8 ms
+  LG_0^3: U0 = 2.0 kBT (P =  131.0 mW): trapped after 1 s =  12.5 %, mean escape time sim =   423.5 ms, exact MFPT =   432.5 ms
+  LG_0^3: U0 = 3.0 kBT (P =  196.4 mW): trapped after 1 s =  28.5 %, mean escape time sim =   750.8 ms, exact MFPT =   750.4 ms
+  LG_0^3: U0 = 4.0 kBT (P =  261.9 mW): trapped after 1 s =  53.0 %, mean escape time sim =     n/a   , exact MFPT =  1428.3 ms
+  LG_0^3: U0 = 5.0 kBT (P =  327.4 mW): trapped after 1 s =  67.5 %, mean escape time sim =     n/a   , exact MFPT =  2911.3 ms
+  LG_0^3: U0 = 6.0 kBT (P =  392.9 mW): trapped after 1 s =  85.0 %, mean escape time sim =     n/a   , exact MFPT =  6236.9 ms
+  LG_0^3: U0 = 7.0 kBT (P =  458.4 mW): trapped after 1 s =  93.5 %, mean escape time sim =     n/a   , exact MFPT = 13849.1 ms
+  LG_0^3: Arrhenius slope d ln(MFPT)/d(U0/kBT) from the exact formula, 8-12 kBT: 0.86 (Kramers limit: 1); 10 kBT -> MFPT = 173.2 s
+
