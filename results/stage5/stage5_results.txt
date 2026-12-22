@@ -1,0 +1,7 @@
+Stage 5: LG_0^1, w0 = 1 um, dipole approximation valid up to a = 64 nm
+  glass       a =  30 nm: trapped above   3.91 W, torque > kT above  378.73 W
+  glass       a =  50 nm: trapped above   0.84 W, torque > kT above   17.67 W
+  glass       a =  64 nm: trapped above   0.41 W, torque > kT above    4.15 W
+  sapphire    a =  30 nm: trapped above   1.18 W, torque > kT above   34.49 W
+  sapphire    a =  50 nm: trapped above   0.25 W, torque > kT above    1.61 W
+  sapphire    a =  64 nm: trapped above   0.12 W, torque > kT above    0.38 W

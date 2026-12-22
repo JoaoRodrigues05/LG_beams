@@ -1,0 +1,51 @@
+Stage 3: Brownian motion, w0 = 1 um, a = 50 nm
+distribution of r at 2 W
+  material    l  mean r (nm): simulation  Boltzmann   std (nm): simulation  Boltzmann
+  glass       0                     79.6       79.2                   41.8       41.8
+  glass       1                    719.0      719.0                   75.5       75.0
+  sapphire    0                     44.0       43.1                   23.0       22.6
+  sapphire    1                    710.6      710.5                   40.9       40.3
+
+particles still trapped after 1 s
+  glass       l = 0  P = 0.05 W  depth =    1.6 kT    0.0 %
+  glass       l = 0  P = 0.10 W  depth =    3.2 kT    2.5 %
+  glass       l = 0  P = 0.20 W  depth =    6.4 kT   62.5 %
+  glass       l = 0  P = 0.30 W  depth =    9.7 kT   95.5 %
+  glass       l = 0  P = 0.50 W  depth =   16.1 kT  100.0 %
+  glass       l = 0  P = 0.70 W  depth =   22.5 kT  100.0 %
+  glass       l = 0  P = 1.00 W  depth =   32.2 kT  100.0 %
+  glass       l = 1  P = 0.05 W  depth =    0.6 kT    0.0 %
+  glass       l = 1  P = 0.10 W  depth =    1.2 kT    1.0 %
+  glass       l = 1  P = 0.20 W  depth =    2.4 kT    8.5 %
+  glass       l = 1  P = 0.30 W  depth =    3.6 kT   32.5 %
+  glass       l = 1  P = 0.50 W  depth =    5.9 kT   87.5 %
+  glass       l = 1  P = 0.70 W  depth =    8.3 kT   96.0 %
+  glass       l = 1  P = 1.00 W  depth =   11.9 kT  100.0 %
+  glass       l = 3  P = 0.05 W  depth =    0.4 kT    1.5 %
+  glass       l = 3  P = 0.10 W  depth =    0.7 kT    3.0 %
+  glass       l = 3  P = 0.20 W  depth =    1.4 kT    6.5 %
+  glass       l = 3  P = 0.30 W  depth =    2.2 kT   12.5 %
+  glass       l = 3  P = 0.50 W  depth =    3.6 kT   41.5 %
+  glass       l = 3  P = 0.70 W  depth =    5.1 kT   71.5 %
+  glass       l = 3  P = 1.00 W  depth =    7.2 kT   94.0 %
+  sapphire    l = 0  P = 0.05 W  depth =    5.3 kT   38.0 %
+  sapphire    l = 0  P = 0.10 W  depth =   10.7 kT   97.5 %
+  sapphire    l = 0  P = 0.20 W  depth =   21.3 kT  100.0 %
+  sapphire    l = 0  P = 0.30 W  depth =   32.0 kT  100.0 %
+  sapphire    l = 0  P = 0.50 W  depth =   53.4 kT  100.0 %
+  sapphire    l = 0  P = 0.70 W  depth =   74.7 kT  100.0 %
+  sapphire    l = 0  P = 1.00 W  depth =  106.7 kT  100.0 %
+  sapphire    l = 1  P = 0.05 W  depth =    2.0 kT    7.5 %
+  sapphire    l = 1  P = 0.10 W  depth =    3.9 kT   37.5 %
+  sapphire    l = 1  P = 0.20 W  depth =    7.9 kT   97.0 %
+  sapphire    l = 1  P = 0.30 W  depth =   11.8 kT  100.0 %
+  sapphire    l = 1  P = 0.50 W  depth =   19.6 kT  100.0 %
+  sapphire    l = 1  P = 0.70 W  depth =   27.5 kT  100.0 %
+  sapphire    l = 1  P = 1.00 W  depth =   39.3 kT  100.0 %
+  sapphire    l = 3  P = 0.05 W  depth =    1.2 kT    1.5 %
+  sapphire    l = 3  P = 0.10 W  depth =    2.4 kT   11.0 %
+  sapphire    l = 3  P = 0.20 W  depth =    4.8 kT   68.0 %
+  sapphire    l = 3  P = 0.30 W  depth =    7.2 kT   93.0 %
+  sapphire    l = 3  P = 0.50 W  depth =   12.0 kT   99.5 %
+  sapphire    l = 3  P = 0.70 W  depth =   16.7 kT  100.0 %
+  sapphire    l = 3  P = 1.00 W  depth =   23.9 kT  100.0 %

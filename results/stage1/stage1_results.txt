@@ -1,0 +1,7 @@
+Stage 1: LG beams, w0 = 1 um, zR = 3.93 um
+largest error of the FFT propagation between -3 zR and 3 zR
+  p  l   power  OAM/photon   width error   Gouy phase error (rad)
+  0  0  1.0000      0.000       4.4e-16       2.2e-16
+  0  1  1.0000      0.998       4.4e-16       4.4e-16
+  0  2  1.0000      1.995       4.4e-16       8.9e-16
+  1  1  1.0000      0.997       4.4e-16       8.9e-16

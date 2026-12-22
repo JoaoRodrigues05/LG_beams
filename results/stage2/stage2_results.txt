@@ -1,0 +1,29 @@
+Stage 2: forces at z = 0, P = 2 W, w0 = 1 um, a = 50 nm
+  material    p  l  r0 (um)  depth/kT  P for 10 kT (W)  torque/kT  speed (rad/s)
+  glass       0  0    0.000      64.4             0.31      0.000           0.00
+  glass       0  1    0.707      23.7             0.84      0.113           1.03
+  glass       0  2    1.000      17.4             1.15      0.167           0.76
+  glass       0  3    1.225      14.4             1.39      0.207           0.63
+  glass       1  0    0.000      64.4             0.31      0.000           0.00
+  glass       1  1    0.468      22.2             0.90      0.106           2.20
+  sapphire    0  0    0.000     213.5             0.09      0.000           0.00
+  sapphire    0  1    0.707      78.5             0.25      1.243          11.30
+  sapphire    0  2    1.000      57.8             0.35      1.829           8.31
+  sapphire    0  3    1.225      47.8             0.42      2.271           6.89
+  sapphire    1  0    0.000     213.5             0.09      0.000           0.00
+  sapphire    1  1    0.468      73.6             0.27      1.165          24.19
+
+same ring radius for every l (w0 changes)
+  material    l  w0 (um)  torque/kT  speed (rad/s)
+  glass       1    1.732      0.038           0.11
+  glass       2    1.225      0.111           0.34
+  glass       3    1.000      0.207           0.63
+  glass       4    0.866      0.321           0.97
+  glass       5    0.775      0.450           1.36
+  glass       6    0.707      0.593           1.80
+  sapphire    1    1.732      0.414           1.26
+  sapphire    2    1.225      1.219           3.70
+  sapphire    3    1.000      2.271           6.89
+  sapphire    4    0.866      3.520          10.68
+  sapphire    5    0.775      4.940          14.98
+  sapphire    6    0.707      6.511          19.75
